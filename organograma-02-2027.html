@@ -12,8 +12,6 @@
     --muted: #4b5563;
     --border: #cbd5e1;
     --primary: #1e40af;
-    --pdf-bg: #b91c1c;
-    --pdf-hover: #991b1b;
   }
 
   * {
@@ -62,38 +60,50 @@
     align-items: center;
     gap: 6px;
   }
-  .home-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    background: #0f172a;
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: 800;
-    font-size: 0.72rem;
-    padding: 4px 9px;
-    border-radius: 5px;
-    letter-spacing: 0.02em;
-  }
-  .home-btn:hover {
-    background: var(--primary);
-  }
+
+  /* Botões táteis em graduação de cinza-escuro para branco/off-white */
+  .home-btn,
   .pdf-btn {
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    background: var(--pdf-bg);
-    color: #ffffff;
     text-decoration: none;
     font-weight: 800;
     font-size: 0.72rem;
     padding: 4px 10px;
     border-radius: 5px;
     letter-spacing: 0.02em;
+    transition: transform 0.08s ease, box-shadow 0.12s ease, background 0.12s ease;
+    cursor: pointer;
+  }
+  .home-btn {
+    background: linear-gradient(180deg, #475569 0%, #1e293b 100%);
+    color: #f8fafc;
+    border: 1px solid #0f172a;
+    box-shadow: 0 2px 0 #0f172a, 0 3px 5px rgba(15, 23, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  }
+  .home-btn:hover {
+    background: linear-gradient(180deg, #64748b 0%, #334155 100%);
+  }
+  .home-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 0 0 #0f172a, inset 0 2px 4px rgba(0, 0, 0, 0.35);
+  }
+
+  .pdf-btn {
+    background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+    color: #1e293b;
+    border: 1px solid #94a3b8;
+    box-shadow: 0 2px 0 #64748b, 0 3px 5px rgba(15, 23, 42, 0.12), inset 0 1px 0 #ffffff;
   }
   .pdf-btn:hover {
-    background: var(--pdf-hover);
+    background: linear-gradient(180deg, #f8fafc 0%, #cbd5e1 100%);
   }
+  .pdf-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 0 0 #64748b, inset 0 2px 4px rgba(15, 23, 42, 0.22);
+  }
+
   .header h1 {
     font-size: 0.95rem;
     font-weight: 800;
